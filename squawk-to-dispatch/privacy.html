@@ -1,20 +1,40 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Squawk to Dispatch: Privacy policy</title><link rel="stylesheet" href="../style.css"></head>
-<body><nav><a href="../index.html">All apps</a></nav><main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squawk to Dispatch: Privacy policy</title>
+<meta name="description" content="How Squawk to Dispatch, an Atlassian Forge app, handles your data.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><nav><a href="../index.html">All apps</a></nav></header>
+<main>
 <h1>Squawk to Dispatch: Privacy policy</h1>
-<p>Publisher: Darshan Rajagoli (individual developer). Last updated 2026-12-09.</p>
+<p class="meta">Tells a small cargo airline which planes can fly tonight, from the defects pilots report in Jira.</p>
+<p><a href="privacy.html">Privacy policy</a> · <a href="terms.html">Terms of use</a> · <a href="support.html">Support</a></p>
 <h2>Where the app runs</h2>
-<p>Squawk to Dispatch is an Atlassian Forge app. It runs on Atlassian's infrastructure inside your Atlassian site. No data leaves Atlassian: the app makes no external network requests (no egress), uses no third-party services, analytics or trackers, and the developer receives none of your data.</p>
-<h2>What the app stores and why</h2>
-<p>The app stores the following in Forge hosted storage, scoped to your installation: the demo fleet, squawks (defect reports linked to Jira issue keys), deferral records (including the name the controller types when confirming a deferral), and a timeline. This is needed so the Fleet board and Squawk panel can show deadlines and release status.</p>
-<p>Permissions requested: <code>storage:app</code> (Forge key-value storage) and <code>read:jira-work</code> (read the clicked issue's summary, description and creation time as the user, check the user's edit permission, and receive the issue-created event).</p>
+<p>Squawk to Dispatch is an Atlassian Forge app for Jira. It runs on Atlassian's cloud, inside your own Atlassian site. It makes no network requests outside Atlassian and uses no third-party services, analytics or trackers. The developer receives none of your data.</p>
+<h2>What the app stores</h2>
+<p>The app keeps the following in Forge storage, separately for each installation:</p>
+<ul>
+<li>The demo fleet, flight schedule and minimum equipment list used by the Fleet board.</li>
+<li>Defect reports (squawks) linked to their Jira issue keys.</li>
+<li>Deferral records, including the name the controller types when confirming a deferral.</li>
+<li>A timeline of changes, so the board can show what happened and when.</li>
+</ul>
+<p>The Fleet board and the Squawk panel need this to show deadlines and whether each plane can be released.</p>
+<h2>Permissions</h2>
+<p>Forge storage, and read access to Jira issues (to read the issue a user opens, check the user&#x27;s edit permission and react when an issue is created).</p>
 <h2>Personal data</h2>
-<p><strong>Stores personal data: Yes, a typed name only.</strong> The app does not store Atlassian account IDs. It stores a free-text name that a controller types when confirming a deferral; that name is stored as an audit label inside Forge storage only. Install-site admins can have it removed by uninstalling the app.</p>
+<p>Yes. The app stores the free-text name a controller types when confirming a deferral. It does not store Atlassian account IDs.</p>
 <h2>AI</h2>
-<p>The optional Rovo agent runs on your own site's Rovo. The developer operates no AI model and has no AI cost or access to your prompts.</p>
+<p>The optional Rovo agent runs on your own site&#x27;s Rovo, under your Atlassian agreement. The developer runs no AI model and never sees your prompts.</p>
 <h2>Deletion</h2>
-<p>When an administrator uninstalls the app, Atlassian deletes the app's Forge storage for that installation. You can also ask for earlier removal through the support page.</p>
-<h2>Contact</h2>
-<p>See the <a href="support.html">support page</a>.</p>
-</main><footer>Published by Darshan Rajagoli (individual developer). Last updated 2026-12-09.</footer></body></html>
+<p>When an administrator uninstalls the app, Atlassian deletes the app's storage for that site. To ask for earlier removal, use the <a href="support.html">support page</a>.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published on this page with a new date.</p>
+</main>
+<footer>Published by Darshan Rajagoli, independent developer. Last updated 9 December 2026.</footer>
+</body>
+</html>
