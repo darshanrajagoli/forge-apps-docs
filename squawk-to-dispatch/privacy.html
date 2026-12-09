@@ -10,7 +10,7 @@
 <p>The app stores the following in Forge hosted storage, scoped to your installation: the demo fleet, squawks (defect reports linked to Jira issue keys), deferral records (including the name the controller types when confirming a deferral), and a timeline. This is needed so the Fleet board and Squawk panel can show deadlines and release status.</p>
 <p>Permissions requested: <code>storage:app</code> (Forge key-value storage) and <code>read:jira-work</code> (read the clicked issue's summary, description and creation time as the user, check the user's edit permission, and receive the issue-created event).</p>
 <h2>Personal data</h2>
-<p><strong>Stores personal data: No (see below).</strong> The app does not store Atlassian account IDs. It stores a free-text name that a controller types when confirming a deferral; that name is stored as an audit label inside Forge storage only. Install-site admins can have it removed by uninstalling the app.</p>
+<p><strong>Stores personal data: Yes, a typed name only.</strong> The app does not store Atlassian account IDs. It stores a free-text name that a controller types when confirming a deferral; that name is stored as an audit label inside Forge storage only. Install-site admins can have it removed by uninstalling the app.</p>
 <h2>AI</h2>
 <p>The optional Rovo agent runs on your own site's Rovo. The developer operates no AI model and has no AI cost or access to your prompts.</p>
 <h2>Deletion</h2>
