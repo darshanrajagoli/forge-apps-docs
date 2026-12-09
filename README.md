@@ -1,12 +1,23 @@
-# forge-apps-docs
+# Forge apps: policies and support
 
-Static privacy, terms and support pages for three Atlassian Forge apps: Squawk to Dispatch, Signed As Seen and Letter to File. Plain HTML and CSS, no build step, no trackers.
+Privacy policies, terms of use and support pages for three free [Atlassian Forge](https://developer.atlassian.com/platform/forge/) apps.
 
-Support contact: GitHub Issues on this repository (no email published).
+**Site:** https://darshanrajagoli.github.io/forge-apps-docs/
 
-## Enable GitHub Pages
-1. Make the repo public (free Pages needs public) once the placeholder is replaced.
-2. Settings > Pages > Build and deployment: Source "Deploy from a branch", branch `main`, folder `/ (root)`.
-3. Pages appear at `https://darshanrajagoli.github.io/forge-apps-docs/<slug>/privacy.html` (also `terms.html`, `support.html`).
+| App | Runs in | Pages |
+| --- | --- | --- |
+| Squawk to Dispatch | Jira | [Privacy](https://darshanrajagoli.github.io/forge-apps-docs/squawk-to-dispatch/privacy.html) · [Terms](https://darshanrajagoli.github.io/forge-apps-docs/squawk-to-dispatch/terms.html) · [Support](https://darshanrajagoli.github.io/forge-apps-docs/squawk-to-dispatch/support.html) |
+| Signed As Seen | Jira Service Management | [Privacy](https://darshanrajagoli.github.io/forge-apps-docs/signed-as-seen/privacy.html) · [Terms](https://darshanrajagoli.github.io/forge-apps-docs/signed-as-seen/terms.html) · [Support](https://darshanrajagoli.github.io/forge-apps-docs/signed-as-seen/support.html) |
+| Letter to File | Jira | [Privacy](https://darshanrajagoli.github.io/forge-apps-docs/letter-to-file/privacy.html) · [Terms](https://darshanrajagoli.github.io/forge-apps-docs/letter-to-file/terms.html) · [Support](https://darshanrajagoli.github.io/forge-apps-docs/letter-to-file/support.html) |
 
-License: MIT.
+## Support
+
+Open an [issue](https://github.com/darshanrajagoli/forge-apps-docs/issues) with the app name in the title.
+
+## About this repository
+
+Plain HTML and CSS served by GitHub Pages from the `main` branch. No build step, no scripts, no trackers.
+
+## License
+
+[MIT](LICENSE)
