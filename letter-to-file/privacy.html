@@ -18,15 +18,16 @@
 <h2>What the app stores</h2>
 <p>The app keeps the following in Forge storage, separately for each installation:</p>
 <ul>
-<li>An assessment for each change in a release: the evidence read from Jira, the answers to FDA&#x27;s questions and the outcome.</li>
-<li>The sign-off record, including the Atlassian account ID of the person who accepted or overrode an assessment.</li>
-<li>App configuration, such as which projects are monitored.</li>
+<li>An assessment for each change in the demo project: a snapshot of the evidence read from Jira (summary, description, labels and linked stories and risks), the answers to FDA&#x27;s questions with their quotes, and the outcome.</li>
+<li>A sign-off trail: the display names of the people who proposed, accepted or overrode each answer, any reason given, the optional FDA clearance number and the time of each action.</li>
+<li>The Atlassian account ID of the person who installed the app, and of the demo project&#x27;s lead during demo setup.</li>
+<li>The release-check result, saved as a property on the release work item, and daily counters that limit how often an assessment can be submitted.</li>
 </ul>
 <p>The app needs this to show each assessment, notice when a change is edited after sign-off, and keep a sign-off trail.</p>
 <h2>Permissions</h2>
 <p>Forge storage; read and write access to Jira issues; read access to user details, to show who signed off; and project and configuration management, used only by the demo setup.</p>
 <h2>Personal data</h2>
-<p>Yes. The app stores the Atlassian account ID of the person who signs off an assessment. It is deleted with the rest of the app&#x27;s data when the app is uninstalled, and you can ask for earlier removal through the support page.</p>
+<p>Yes. The app stores the display names of people who act on an assessment, and the Atlassian account IDs of the installer and the demo project&#x27;s lead. It stores no email addresses. It is deleted with the rest of the app&#x27;s data when the app is uninstalled, and you can ask for earlier removal through the support page.</p>
 <h2>AI</h2>
 <p>The app&#x27;s decisions follow a fixed, published set of questions and do not use AI. The optional coding-assistant tools run on your own site under your Atlassian agreement. The developer runs no AI model and never sees your data.</p>
 <h2>Deletion</h2>
