@@ -19,14 +19,15 @@
 <p>The app keeps the following in Forge storage, separately for each installation:</p>
 <ul>
 <li>A copy of the request details each approver was shown, with a hash of those details.</li>
-<li>Approval and decision events, kept as a hash-linked audit trail.</li>
+<li>Approval and decision events, including the reason an approver types, kept as a hash-linked audit trail.</li>
+<li>On sites where the Assets API is not available, the app&#x27;s own vendor list: vendor names and, for each bank account, only a keyed hash and the last 4 digits. The full account number is never stored.</li>
 <li>App configuration and demo-setup progress.</li>
 </ul>
 <p>The app needs this to show what an approver saw, to void an approval when those details change, and to keep an audit trail.</p>
 <h2>Permissions</h2>
 <p>Forge storage; read and write access to Jira and Jira Service Management requests and approvals; read and write access to Assets, to set up and watch the demo vendor list; and project and configuration management, used only by the demo setup.</p>
 <h2>Personal data</h2>
-<p>Yes. The app never stores raw Atlassian account IDs or names. It stores a keyed hash of each approver&#x27;s account ID so the audit trail can tell people apart. The key is unique to your installation and lives in the app&#x27;s storage, so we treat these hashes as personal data. They are deleted with the rest of the app&#x27;s data when the app is uninstalled.</p>
+<p>Yes. The app never stores raw Atlassian account IDs or names. It stores a keyed hash of each approver&#x27;s account ID so the audit trail can tell people apart, and the free-text reason an approver types. The key is unique to your installation and lives in the app&#x27;s storage, so we treat these hashes as personal data. They are deleted with the rest of the app&#x27;s data when the app is uninstalled.</p>
 <h2>AI</h2>
 <p>The app uses no AI. The developer has no access to your data.</p>
 <h2>Deletion</h2>
