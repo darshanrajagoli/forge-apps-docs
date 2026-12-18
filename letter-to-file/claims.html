@@ -52,6 +52,15 @@
 <li>Open the release work item and click <strong>Release</strong>. Jira refuses and names the waiting changes.</li>
 </ol>
 
+<h2>Read the tests</h2>
+<ul>
+<li>FDA's flowchart answers for its 19 examples, written down without access to our code: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/letter-to-file/test/blind/fda-flowchart-paths.json"><code>test/blind/fda-flowchart-paths.json</code></a>, checked by <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/letter-to-file/test/blind/flowchart.test.ts"><code>test/blind/flowchart.test.ts</code></a>.</li>
+<li>The blind score and the rerun after the fail-safe change: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/letter-to-file/test/blind/score.test.ts"><code>test/blind/score.test.ts</code></a> and <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/letter-to-file/test/failsafe.test.ts"><code>test/failsafe.test.ts</code></a>. Full write-up: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/letter-to-file/docs/EVAL.md"><code>docs/EVAL.md</code></a>.</li>
+<li>Every flowchart path and the 49,152 answer combinations: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/letter-to-file/test/flowchart-paths.test.ts"><code>test/flowchart-paths.test.ts</code></a>.</li>
+<li>Made-up quotes rejected, and no tool can accept or attest: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/letter-to-file/test/actions.test.ts"><code>test/actions.test.ts</code></a>.</li>
+</ul>
+<p>To run every test: clone <a href="https://github.com/darshanrajagoli/forge-apps">github.com/darshanrajagoli/forge-apps</a>, then <code>pnpm install</code> and <code>pnpm test</code>.</p>
+
 <h2>Limits</h2>
 <ul>
 <li>The graph is our reading of FDA's 2017 guidance. It has not been reviewed by a regulatory expert.</li>

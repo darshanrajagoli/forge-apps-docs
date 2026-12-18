@@ -49,6 +49,14 @@
 <li><strong>The approval is Jira's own.</strong> Approving in the packet records a real Jira Service Management approval, made as you, in the request's Approvals section.</li>
 </ul>
 
+<h2>Read the tests</h2>
+<ul>
+<li>The six measured changes, with the result of each: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/signed-as-seen/docs/LOCK_MATRIX.md"><code>docs/LOCK_MATRIX.md</code></a>.</li>
+<li>A stale approve click is refused, a bank change voids the approval, and a new approval comes back: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/signed-as-seen/test/loop.test.ts"><code>test/loop.test.ts</code></a>.</li>
+<li>"Mark paid" is refused while an approval no longer matches, and the person who made the change cannot approve the new request: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/signed-as-seen/test/paid-gate.test.ts"><code>test/paid-gate.test.ts</code></a>.</li>
+</ul>
+<p>To run every test: clone <a href="https://github.com/darshanrajagoli/forge-apps">github.com/darshanrajagoli/forge-apps</a>, then <code>pnpm install</code> and <code>pnpm test</code>.</p>
+
 <h2>Limits</h2>
 <ul>
 <li>One measured run per row, on one test site. Not repeated across sites or plans.</li>

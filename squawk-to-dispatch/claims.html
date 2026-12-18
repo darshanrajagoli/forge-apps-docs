@@ -91,6 +91,14 @@
 <li><strong>No data leaves your site.</strong> The app asks only for <code>read:jira-work</code> and <code>storage:app</code>, and makes no outside requests. Jira shows these on the install screen.</li>
 </ul>
 
+<h2>Read the tests</h2>
+<ul>
+<li>The 42 FAA records with their expected items: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/squawk-to-dispatch/test/independent.json"><code>test/independent.json</code></a>. The test that scores them: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/squawk-to-dispatch/test/independent.test.ts"><code>test/independent.test.ts</code></a>.</li>
+<li>The 31 blind phrasings: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/squawk-to-dispatch/test/blind.json"><code>test/blind.json</code></a>, scored by <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/squawk-to-dispatch/test/blind.test.ts"><code>test/blind.test.ts</code></a>.</li>
+<li>The matcher itself, plain code with no language model: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/squawk-to-dispatch/src/match/matcher.ts"><code>src/match/matcher.ts</code></a>.</li>
+</ul>
+<p>To run every test: clone <a href="https://github.com/darshanrajagoli/forge-apps">github.com/darshanrajagoli/forge-apps</a>, then <code>pnpm install</code> and <code>pnpm test</code>.</p>
+
 <h2>What we know it does not do well</h2>
 <ul>
 <li>Most FAA records are airline and business-jet reports written in capitals and shorthand, not notes from small-plane pilots.</li>
