@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signed As Seen: check our numbers</title>
+<meta name="description" content="Every number Signed As Seen claims, how we measured it, and what we did not measure.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="wide">
+<header><nav><a href="../index.html">All apps</a><a href="index.html">Signed As Seen</a></nav></header>
+<main>
+<h1>Check our numbers</h1>
+<p class="meta">Every claim we make for Signed As Seen, how we measured it, and what we did not measure.</p>
+
+<p class="big">Jira's own lock stopped 3 of the 6 ways we tried to change a request after it was approved. Signed As Seen catches 2 of the other 3, and a third in a test run.</p>
+<p>An approver reads a purchase request and approves it. Then the amount or the vendor's bank account changes, and the money goes out on an approval the approver never gave. Signed As Seen records exactly what the approver saw and voids the approval when any of it changes.</p>
+
+<h2>Why it matters</h2>
+<p>The FBI's 2025 Internet Crime Report lists business email compromise losses of <strong>$3,046,598,558</strong> for 2025 (page 26, "Three Year Complaint Loss Comparison"). The report defines it on page 59 as "a scam targeting businesses or individuals working with suppliers and/or businesses regularly performing wire transfer payments." A changed vendor bank account is the classic way it happens. Source: <a href="https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf">FBI IC3 2025 report (PDF)</a>.</p>
+
+<h2>What we measured</h2>
+<p>On 9 December 2026, on a real Jira Service Management company-managed project, with Jira's lock (<code>jira.issue.editable=false</code>) set on the "Ready to pay" and "Paid" statuses.</p>
+<div class="table"><table>
+<thead><tr><th>#</th><th>How the request changed</th><th>Jira's lock</th><th>Signed As Seen</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Amount edited while the request waits for approval</td><td><span class="lz bad">Not stopped</span></td><td><span class="lz ok">Caught</span> The approve click is refused and shows Amount (USD) $4,800 to $48,000. Run in the browser with a real approver.</td></tr>
+<tr><td>2</td><td>Vendor's bank account changed in Assets after approval</td><td><span class="lz bad">Not stopped</span> Assets is not on the request.</td><td><span class="lz ok">Caught</span> Approval voided with the old and new account, and a new approval created. Run in the browser with a real approval.</td></tr>
+<tr><td>3</td><td>Admin or app edit using <code>overrideEditableFlag</code> after approval</td><td><span class="lz bad">Not stopped</span> The amount became $48,000 in Ready to pay.</td><td><span class="lz ok">Caught in a test run</span> Voided within 8 seconds. We reached Ready to pay through a test-only step, not a real approval, so we count this one as provisional.</td></tr>
+<tr><td>4</td><td>A field edited through the REST API after approval</td><td><span class="lz ok">Stopped</span> HTTP 400</td><td>Not needed</td></tr>
+<tr><td>5</td><td>Attachment added after approval</td><td><span class="lz ok">Stopped</span> HTTP 403</td><td>Not needed</td></tr>
+<tr><td>6</td><td>Inline edit in the Jira work item view after approval</td><td><span class="lz ok">Stopped</span> Jira shows an error and keeps the value</td><td>Not needed</td></tr>
+</tbody>
+</table></div>
+<p>Comments and entity properties can still be added after approval. They are not part of what the approver signs, so we do not count them.</p>
+<div class="note">Not measured: changes made by a Jira Automation rule. We make no claim about Automation either way.</div>
+
+<h2>Try it yourself</h2>
+<ol>
+<li>Install the app, then go to Jira settings, Apps, <strong>Signed As Seen</strong> and press <strong>Set up demo site</strong>. It takes about 40 seconds and creates five vendors and five purchase requests.</li>
+<li>Open request #1 (4 x 14" laptops, $4,800, Northwind Traders) in two tabs.</li>
+<li>In tab 2 change <strong>SAA Amount (USD)</strong> to 48000. In tab 1 type a reason and click <strong>Approve</strong>. It is refused and shows the change.</li>
+<li>Put the amount back, re-read, and approve. Then change Northwind's bank account, in Assets or in the Vendor list under the packet. Within about 10 seconds the approval is voided and a new one waits.</li>
+</ol>
+
+<h2>Other claims</h2>
+<ul>
+<li><strong>Nothing leaves your site.</strong> The app calls no outside servers and uses no AI model. Its permissions are shown on the Jira install screen. It needs write access to set up the demo project and the vendor records in Assets.</li>
+<li><strong>The approval is Jira's own.</strong> Approving in the packet records a real Jira Service Management approval, made as you, in the request's Approvals section.</li>
+</ul>
+
+<h2>Limits</h2>
+<ul>
+<li>One measured run per row, on one test site. Not repeated across sites or plans.</li>
+<li>Row 3 is provisional, as explained above.</li>
+<li>The demo data is fictional: five vendors and five requests.</li>
+</ul>
+</main>
+<footer>Published by Darshan Rajagoli, independent developer. Last updated 18 December 2026.</footer>
+</body>
+</html>

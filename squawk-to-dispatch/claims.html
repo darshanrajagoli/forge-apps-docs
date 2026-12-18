@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squawk to Dispatch: check our numbers</title>
+<meta name="description" content="Every number Squawk to Dispatch claims, with the public records you can check them against.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="wide">
+<header><nav><a href="../index.html">All apps</a><a href="index.html">Squawk to Dispatch</a></nav></header>
+<main>
+<h1>Check our numbers</h1>
+<p class="meta">Every number we quote for Squawk to Dispatch, and how you can check it yourself.</p>
+
+<p class="big">38 of 42 real defect reports matched to the right list item on the first suggestion.</p>
+<p>A pilot or mechanic types a defect in their own words. Squawk to Dispatch suggests which item on the approved list it is. We tested that on 42 real write-ups from the FAA's public Service Difficulty Reporting System. The app's first suggestion was right for 38 of them, and the right item was in the top 3 for 40.</p>
+<p>For comparison, a plain word search over the item titles got 29 of 42 right, and a word search over titles plus our keyword lists got 31 of 42.</p>
+
+<h2>Check any row yourself</h2>
+<ol>
+<li>Open the FAA's public query at <a href="https://sdrs.faa.gov/">sdrs.faa.gov</a>.</li>
+<li>Search by Operator Control Number and paste the number from the table below.</li>
+<li>Compare the report text, aircraft and date with our row.</li>
+</ol>
+<div class="note">How we picked the records: for each list item we searched the FAA query for the item's name and took the first records, in the order the site returned them, that described the item not working. We skipped damage, corrosion and missing-hardware reports. We wrote down the expected item before running the app, and the matching code was not changed for this test.</div>
+
+<h2>All 42 records</h2>
+<p>The 4 misses are listed first.</p>
+<div class="table"><table>
+<thead><tr><th>#</th><th>Operator Control Number</th><th>Aircraft, date</th><th>Report text, as filed</th><th>Right item</th><th>App's first suggestion</th><th>Result</th></tr></thead>
+<tbody>
+<tr><td>1</td><td><code>9WGA2023072051301</code></td><td class="nowrap">MD11F<br>7/20/2023</td><td>ON CLIMB OUT AUTO PILOT 2 INOP</td><td>Autopilot <span class="nowrap">(22-01)</span></td><td>VHF COM #2 <span class="nowrap">(23-01)</span></td><td><span class="lz bad">Miss</span></td></tr>
+<tr><td>2</td><td><code>2024FA0000814</code></td><td class="nowrap">1730A<br>11/4/2024</td><td>THE AMMETER INDICATED A DISCHARGE AND LOW VOLTAGE WARNING LIGHT ILLUMINATED</td><td>Loadmeter / ammeter <span class="nowrap">(24-02)</span></td><td>Cargo door warning light <span class="nowrap">(52-01)</span></td><td><span class="lz bad">Miss</span></td></tr>
+<tr><td>3</td><td><code>CALA2023042501244</code></td><td class="nowrap">737900ER<br>4/25/2023</td><td>BOTH RED POS LGTS INOP</td><td>Navigation (position) lights <span class="nowrap">(33-03)</span></td><td>No suggestion</td><td><span class="lz bad">Miss</span></td></tr>
+<tr><td>4</td><td><code>CALA2024111301129</code></td><td class="nowrap">757224<br>11/10/2024</td><td>PDA 2 RT GREEN NAV LIGHT MISSING COVER AND GREEN LENS</td><td>Navigation (position) lights <span class="nowrap">(33-03)</span></td><td>GPS #2 <span class="nowrap">(34-02)</span></td><td><span class="lz bad">Miss</span></td></tr>
+<tr><td>5</td><td><code>HYIA20240322001</code></td><td class="nowrap">P2012<br>3/22/2024</td><td>CABIN HEATER WARNING LIGHT ILLUMINATED, AND HEAT WAS VERY COLD WITH NO AIR FLOW</td><td>Cabin heater / defog <span class="nowrap">(21-01)</span></td><td>Cabin heater / defog <span class="nowrap">(21-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>6</td><td><code>HYIA20250121001</code></td><td class="nowrap">P2012<br>1/20/2025</td><td>BURNING PLASTIC SMELL FROM THE HEATER THEN THE HEATER STOPPED WORKING</td><td>Cabin heater / defog <span class="nowrap">(21-01)</span></td><td>Cabin heater / defog <span class="nowrap">(21-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>7</td><td><code>ASAA2023010841465</code></td><td class="nowrap">7379<br>1/8/2023</td><td>AUTOPILOT A INOP</td><td>Autopilot <span class="nowrap">(22-01)</span></td><td>Autopilot <span class="nowrap">(22-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>8</td><td><code>ENHA LP217387</code></td><td class="nowrap">208B<br>2/23/2023</td><td>AUTOPILOT DISENGAGES ON ITS WON, TAKES YOU INTO A DIVE AND ALL CONTROLS GET STIFF</td><td>Autopilot <span class="nowrap">(22-01)</span></td><td>Autopilot <span class="nowrap">(22-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>9</td><td><code>9JLA2023052219508</code></td><td class="nowrap">200<br>4/18/2023</td><td>THE FLIGHT CREW REPORTED THAT THE #2 COMM WOULD NOT TRANSMIT IN FLIGHT</td><td>VHF COM #2 <span class="nowrap">(23-01)</span></td><td>VHF COM #2 <span class="nowrap">(23-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>10</td><td><code>2024FA0000242</code></td><td class="nowrap">172P<br>3/21/2024</td><td>AMMETER SHOWING DISCHARGE, NO VOLTAGE TO FIELD</td><td>Loadmeter / ammeter <span class="nowrap">(24-02)</span></td><td>Loadmeter / ammeter <span class="nowrap">(24-02)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>11</td><td><code>2024FA0000245</code></td><td class="nowrap">172P<br>3/21/2024</td><td>ELT FOUND INOPERATIVE DURING INSPECTION</td><td>Emergency locator transmitter <span class="nowrap">(25-01)</span></td><td>Emergency locator transmitter <span class="nowrap">(25-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>12</td><td><code>YAAA2024100900764</code></td><td class="nowrap">207<br>10/9/2024</td><td>UPON G-SWITCH TEST, ELT FAILS TO ACTIVATE</td><td>Emergency locator transmitter <span class="nowrap">(25-01)</span></td><td>Emergency locator transmitter <span class="nowrap">(25-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>13</td><td><code>IXXA20231115080</code></td><td class="nowrap">7572Q8<br>11/12/2023</td><td>FIRST OFFICER'S SEAT, INERTIA SEAT BELT REEL DOES NOT LOCK</td><td>Passenger seat belts <span class="nowrap">(25-02)</span></td><td>Passenger seat belts <span class="nowrap">(25-02)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>14</td><td><code>DALA2024091609041</code></td><td class="nowrap">BD5001A11<br>9/11/2024</td><td>CA SEAT BELT WILL NOT RELEASE WHEN TWIST BUCKLE IS TURNED</td><td>Passenger seat belts <span class="nowrap">(25-02)</span></td><td>Passenger seat belts <span class="nowrap">(25-02)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>15</td><td><code>ASAA2023042542998</code></td><td class="nowrap">737890<br>4/25/2023</td><td>#1 FLIGHT DECK FUEL QUANTITY INDICATOR INTERMITTENTLY BLANKS AND THEN RETURNS</td><td>Fuel quantity indicators <span class="nowrap">(28-01)</span></td><td>Fuel quantity indicators <span class="nowrap">(28-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>16</td><td><code>AALA202311135081</code></td><td class="nowrap">737823<br>11/12/2023</td><td>RIGHT FUEL QUANTITY INDICATION ERRATIC</td><td>Fuel quantity indicators <span class="nowrap">(28-01)</span></td><td>Fuel quantity indicators <span class="nowrap">(28-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>17</td><td><code>ASAA2023091245110</code></td><td class="nowrap">737890<br>9/12/2023</td><td>#1 GAUGE (FUEL) ON WING INOP</td><td>Fuel quantity indicators <span class="nowrap">(28-01)</span></td><td>Fuel quantity indicators <span class="nowrap">(28-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>18</td><td><code>SWAA2023042830578</code></td><td class="nowrap">7377H4<br>4/24/2023</td><td>#1 ENGINE FUEL FLOW INDICATOR ERRATIC</td><td>Fuel flow indicator <span class="nowrap">(28-02)</span></td><td>Fuel flow indicator <span class="nowrap">(28-02)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>19</td><td><code>1EOR21200663</code></td><td class="nowrap">ECLIPSEEA500<br>10/8/2023</td><td>PILOT REPORTS PITOT HEAT FAIL CAS DURING ROUTINE FLIGHT</td><td>Pitot heat <span class="nowrap">(30-01)</span></td><td>Pitot heat <span class="nowrap">(30-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>20</td><td><code>FDEA202403140333</code></td><td class="nowrap">A300F4605R<br>3/14/2024</td><td>DURING CLIMB RECEIVED FO PITOT HEAT FAULT</td><td>Pitot heat <span class="nowrap">(30-01)</span></td><td>Pitot heat <span class="nowrap">(30-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>21</td><td><code>CALA2023052401611</code></td><td class="nowrap">737824<br>5/22/2023</td><td>RT RETRACTIBLE LANDING LIGHT INOP RETRACT MOTOR OK, LIGHT RETRACTED, ALL OTHER LANDING LIGHTS OK</td><td>Landing lights <span class="nowrap">(33-01)</span></td><td>Landing lights <span class="nowrap">(33-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>22</td><td><code>YENA2023052600554</code></td><td class="nowrap">A320232<br>5/25/2023</td><td>L/H LANDING LIGHT INOPERATIVE</td><td>Landing lights <span class="nowrap">(33-01)</span></td><td>Landing lights <span class="nowrap">(33-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>23</td><td><code>HYIA20230623001</code></td><td class="nowrap">BN2<br>6/19/2023</td><td>PILOT REPORTED SPARKS COMING FROM LEFT LANDING LIGHT SWITCH WHEN TURNED ON</td><td>Landing lights <span class="nowrap">(33-01)</span></td><td>Landing lights <span class="nowrap">(33-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>24</td><td><code>CALA2024090400554</code></td><td class="nowrap">737824<br>9/1/2024</td><td>PDA 2 NOSE TAXI LIGHT MISSING</td><td>Taxi light <span class="nowrap">(33-02)</span></td><td>Taxi light <span class="nowrap">(33-02)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>25</td><td><code>KCSA202405151055</code></td><td class="nowrap">7474B5F<br>5/15/2024</td><td>AFT MASS RED STROBE LIGHT INOP AIRCRAFT RIGHT</td><td>Anti-collision (strobe) lights <span class="nowrap">(33-04)</span></td><td>Anti-collision (strobe) lights <span class="nowrap">(33-04)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>26</td><td><code>CALA2024120301390</code></td><td class="nowrap">7379<br>12/1/2024</td><td>BOTH UPPER AND LOWER ANTI-COLLISION LIGHTS INOP</td><td>Anti-collision (strobe) lights <span class="nowrap">(33-04)</span></td><td>Anti-collision (strobe) lights <span class="nowrap">(33-04)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>27</td><td><code>2025FA0000469</code></td><td class="nowrap">B200GT<br>7/10/2025</td><td>ON OCCASION, THE UPPER AND LOWER ANTICOLLISION BEACON LIGHTS HAVE FAILED (STOPPED FLASHING) AFTER FIRST ENGINE START</td><td>Anti-collision (strobe) lights <span class="nowrap">(33-04)</span></td><td>Anti-collision (strobe) lights <span class="nowrap">(33-04)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>28</td><td><code>FDEA202506191012</code></td><td class="nowrap">7673S2F<br>6/19/2025</td><td>ONLOAD TEAM REPORTS FWD LOWER CARGO LIGHTS INOP, CARGO HANDLING SYSTEM WORKS FINE</td><td>Cargo compartment lights <span class="nowrap">(33-05)</span></td><td>Cargo compartment lights <span class="nowrap">(33-05)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>29</td><td><code>ASAA2023022542069</code></td><td class="nowrap">737790<br>2/25/2023</td><td>FLIGHT DECK EMERGENCY DOME LIGHT INOP</td><td>Cockpit dome light <span class="nowrap">(33-06)</span></td><td>Cockpit dome light <span class="nowrap">(33-06)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>30</td><td><code>DALA2023112109622</code></td><td class="nowrap">A330323<br>11/18/2023</td><td>SHIP 3315 F/O SIDE DOME LIGHT DIM BULB POPPED</td><td>Cockpit dome light <span class="nowrap">(33-06)</span></td><td>Cockpit dome light <span class="nowrap">(33-06)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>31</td><td><code>QMLA2023122220118</code></td><td class="nowrap">EC135P2<br>12/21/2023</td><td>INSTRUMENT LIGHTS FLICKERED AND THEN WENT OUT</td><td>Instrument panel lights <span class="nowrap">(33-07)</span></td><td>Instrument panel lights <span class="nowrap">(33-07)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>32</td><td><code>4VAA202305084002</code></td><td class="nowrap">2000SAAB<br>5/4/2023</td><td>THE CREW REPORTED THAT AFTER TAKE-OFF, ALL INSTRUMENT LIGHTS FLICKERED</td><td>Instrument panel lights <span class="nowrap">(33-07)</span></td><td>Instrument panel lights <span class="nowrap">(33-07)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>33</td><td><code>A6WA202404288733</code></td><td class="nowrap">CL6002B19<br>4/28/2024</td><td>STANDBY ATTITUDE INDICATOR TUMBLED AFTER TAKE-OFF, INACCURATE DURING FLIGHT</td><td>Standby attitude indicator <span class="nowrap">(34-01)</span></td><td>Standby attitude indicator <span class="nowrap">(34-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>34</td><td><code>QR9R2023081500002</code></td><td class="nowrap">BK117C2<br>8/15/2023</td><td>DURING PREFLIGHT, STANDBY ATTITUDE INDICATOR FAILED TO POWER UP</td><td>Standby attitude indicator <span class="nowrap">(34-01)</span></td><td>Standby attitude indicator <span class="nowrap">(34-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>35</td><td><code>2023F00090</code></td><td class="nowrap">73773A<br>3/9/2023</td><td>STBY HORIZON INOP</td><td>Standby attitude indicator <span class="nowrap">(34-01)</span></td><td>Standby attitude indicator <span class="nowrap">(34-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>36</td><td><code>ABXA20240720140</code></td><td class="nowrap">767383<br>7/20/2024</td><td>DURING TAXI OUT LEFT AND RIGHT TRANSPONDER INOP</td><td>Transponder #2 <span class="nowrap">(34-03)</span></td><td>Transponder #2 <span class="nowrap">(34-03)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>37</td><td><code>ABXA2023042466</code></td><td class="nowrap">767232<br>4/22/2023</td><td>WX RADAR FAIL ON TAXI</td><td>Weather radar <span class="nowrap">(34-05)</span></td><td>Weather radar <span class="nowrap">(34-05)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>38</td><td><code>ASAA2023062043681</code></td><td class="nowrap">737890<br>6/20/2023</td><td>WEATHER RADAR FAILED ON DESCENT THROUGH 1000 MSL</td><td>Weather radar <span class="nowrap">(34-05)</span></td><td>Weather radar <span class="nowrap">(34-05)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>39</td><td><code>IPXA2023052593310</code></td><td class="nowrap">A300F4622R<br>5/24/2023</td><td>WX RADAR DOES NOT DISPLAY WX OR GND MAP</td><td>Weather radar <span class="nowrap">(34-05)</span></td><td>Weather radar <span class="nowrap">(34-05)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>40</td><td><code>WMAA202301120028</code></td><td class="nowrap">DHC8400<br>1/10/2023</td><td>DURING FLIGHT FROM PHL TO YTZ, FUSELAGE DOOR WARNING LIGHT ILLUMINATED UPON REACHING FL240</td><td>Cargo door warning light <span class="nowrap">(52-01)</span></td><td>Cargo door warning light <span class="nowrap">(52-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>41</td><td><code>FXTA20240802001</code></td><td class="nowrap">408<br>8/1/2024</td><td>RH INERTIAL SEPARATOR INOPERATIVE</td><td>Inertial separator caution light <span class="nowrap">(71-01)</span></td><td>Inertial separator caution light <span class="nowrap">(71-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+<tr><td>42</td><td><code>FXGA2024102100781</code></td><td class="nowrap">408<br>10/16/2024</td><td>FLIGHT CREW WROTE UP "INERTIAL SEP R" CAS WARNING MESSAGE WAS DISPLAYED</td><td>Inertial separator caution light <span class="nowrap">(71-01)</span></td><td>Inertial separator caution light <span class="nowrap">(71-01)</span></td><td><span class="lz ok">Match</span></td></tr>
+</tbody>
+</table></div>
+
+<h2>A second, blind test</h2>
+<p>Before the FAA test, a separate AI agent wrote 31 short pilot-style phrasings. It saw only the item names, never our keyword lists. The app's first suggestion was right for 30 of 31, against 23 for a title word search and 25 for a title plus keyword search. The one miss was "GPS2 lost sat lock, no position, shows dr". These phrasings were not written by pilots, which is why we lead with the FAA records.</p>
+
+<h2>Try it in the app</h2>
+<ol>
+<li>Install the app and open the Fleet Dispatch Board from the Apps menu. Press <strong>Seed demo data</strong>. You get 3 green and 5 amber planes.</li>
+<li>Create a work item called <code>N208QX left landing light inop</code> and open the Squawk Dispatch panel on it.</li>
+<li>The first suggestion is <strong>Landing lights (33-01)</strong>. The same words always give the same list, because the matching is plain code with no AI model.</li>
+</ol>
+
+<h2>Other numbers</h2>
+<ul>
+<li><strong>About 45 seconds to install, about 8 seconds from Seed demo data to the board.</strong> One run on a fresh test site on 9 December 2026, rounded. Not an average.</li>
+<li><strong>No data leaves your site.</strong> The app asks only for <code>read:jira-work</code> and <code>storage:app</code>, and makes no outside requests. Jira shows these on the install screen.</li>
+</ul>
+
+<h2>What we know it does not do well</h2>
+<ul>
+<li>Most FAA records are airline and business-jet reports written in capitals and shorthand, not notes from small-plane pilots.</li>
+<li>The FAA set covers 21 of the 34 list items. There were no usable records for GPS #2, ADF, TAWS, crew oxygen, windshield anti-ice, wheel fairings and a few others.</li>
+<li>The approved list and repair intervals are sample data modelled on the public FAA structure. They are not FAA text.</li>
+<li>The keywords were written by the developer, not by a maintenance professional, and the expected items are our own reading of each report.</li>
+</ul>
+</main>
+<footer>Published by Darshan Rajagoli, independent developer. Last updated 18 December 2026.</footer>
+</body>
+</html>

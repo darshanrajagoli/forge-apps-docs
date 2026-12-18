@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Letter to File: check our numbers</title>
+<meta name="description" content="Every number Letter to File claims, how we measured it, and where it falls short.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body class="wide">
+<header><nav><a href="../index.html">All apps</a><a href="index.html">Letter to File</a></nav></header>
+<main>
+<h1>Check our numbers</h1>
+<p class="meta">Every claim we make for Letter to File, how we measured it, and where it falls short.</p>
+
+<p class="big">The decision graph reaches FDA's own conclusion on all 19 of FDA's worked examples, and Jira refuses to ship a release while any change is still waiting.</p>
+<p>Medical device software teams must decide, for every change, whether it needs a new FDA 510(k) submission or can be documented in a "letter to file". Letter to File walks each change through the questions in FDA's guidance and blocks the Jira release until the regulatory lead has signed off on every change.</p>
+
+<h2>The FDA flowchart, checked against FDA's own examples</h2>
+<p>FDA's guidance <a href="https://www.fda.gov/media/99785/download">"Deciding When to Submit a 510(k) for a Software Change to an Existing Device" (PDF)</a> has a decision flowchart (Figure 1) and 19 worked examples in Appendix A.</p>
+<ul>
+<li>Five of the flowchart's six steps match FDA's wording. The sixth, FDA's extra checks, is always a sign-off by the regulatory lead.</li>
+<li>Given FDA's answers to the flowchart questions for each of the 19 examples, the graph reaches FDA's conclusion on <strong>19 of 19</strong>. The answers were transcribed by someone without access to our code.</li>
+<li>We tested every route through the flowchart: 7 paths, 31 with every sub-question expanded, 15 with an agreed change plan in place, and 49,152 answer combinations against one safety rule.</li>
+</ul>
+<div class="note">This checks the routing, not the reading of change text. That is the next section.</div>
+
+<h2>Reading the change text: where it falls short, and what we did about it</h2>
+<p>We also asked the app to answer the questions from each example's text alone, without FDA's answers.</p>
+<div class="table"><table>
+<thead><tr><th>Run</th><th>Correct of 19</th><th>True 510(k) cases waved through</th><th>Asks a person</th></tr></thead>
+<tbody>
+<tr><td>Always answer "letter to file"</td><td>11</td><td>8 of 8</td><td>Never</td></tr>
+<tr><td>Always answer "510(k)"</td><td>8</td><td>0 of 8</td><td>Never</td></tr>
+<tr><td>First blind run of the app</td><td>11</td><td>7 of 8 (the 8th left undecided)</td><td>1 of 19</td></tr>
+<tr><td>Current app, after the fail-safe change</td><td>None decided on text alone</td><td><span class="lz ok">0 of 8</span></td><td>19 of 19</td></tr>
+</tbody>
+</table></div>
+<p>The first blind run was no better than always saying "letter to file", and it would have waved 7 real 510(k) changes through. So we changed the app: it never makes the final call from text alone. It suggests answers with quotes from the change, and the regulatory lead decides. In the rerun it waved none of the 8 through.</p>
+
+<h2>Release gate</h2>
+<ul>
+<li>On our test site, Jira's Release transition returned <strong>HTTP 400</strong> naming the changes still waiting. After those changes moved to the next release, the same transition succeeded.</li>
+<li>A quote that is not in the source text is rejected, and an answer of "yes" with no quote does not count as a yes.</li>
+<li>An assistant or tool connected through MCP can suggest answers but can never accept a decision or sign FDA's extra checks. Only the regulatory lead can.</li>
+</ul>
+
+<h2>Try it yourself</h2>
+<ol>
+<li>Install the app, then go to Jira settings, Apps, Letter to File and press <strong>Seed demo</strong>. It takes about a minute and creates the fictional GlucoGuide project.</li>
+<li>Press <strong>Open release 4.2</strong>. Six changes, one marked "Needs 510(k) review", and a banner saying 4.2 can't ship yet.</li>
+<li>Open the release work item and click <strong>Release</strong>. Jira refuses and names the waiting changes.</li>
+</ol>
+
+<h2>Limits</h2>
+<ul>
+<li>The graph is our reading of FDA's 2017 guidance. It has not been reviewed by a regulatory expert.</li>
+<li>The demo changes are fictional, and there are only seven of them.</li>
+<li>This app helps a team record its reasoning. It is not legal or regulatory advice.</li>
+<li>Nothing leaves your site. The app calls no outside servers and runs no AI model of its own.</li>
+</ul>
+</main>
+<footer>Published by Darshan Rajagoli, independent developer. Last updated 18 December 2026.</footer>
+</body>
+</html>
