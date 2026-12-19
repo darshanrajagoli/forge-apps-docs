@@ -21,6 +21,8 @@
 <li>A copy of the request details each approver was shown, with a hash of those details.</li>
 <li>Approval and decision events, including the reason an approver types, kept as a hash-linked audit trail.</li>
 <li>On sites where the Assets API is not available, the app&#x27;s own vendor list: vendor names and, for each bank account, only a keyed hash and the last 4 digits. The full account number is never stored.</li>
+<li>For each vendor in that list, the vendor&#x27;s phone number and when it last changed. When someone changes a bank account in that list: a keyed hash of who changed it, and when.</li>
+<li>When someone records a callback to a vendor: the vendor contact&#x27;s name as typed, the time, and a keyed hash of who recorded it.</li>
 <li>App configuration and demo-setup progress.</li>
 </ul>
 <p>The app needs this to show what an approver saw, to void an approval when those details change, and to keep an audit trail.</p>
@@ -35,6 +37,6 @@
 <h2>Changes</h2>
 <p>If this policy changes, the new version will be published on this page with a new date.</p>
 </main>
-<footer>Published by Darshan Rajagoli, independent developer. Last updated 9 December 2026.</footer>
+<footer>Published by Darshan Rajagoli, independent developer. Last updated 19 December 2026.</footer>
 </body>
 </html>
