@@ -30,10 +30,11 @@
 <tr><td>4</td><td>A field edited through the REST API after approval</td><td><span class="lz ok">Stopped</span> HTTP 400</td><td>Not needed</td></tr>
 <tr><td>5</td><td>Attachment added after approval</td><td><span class="lz ok">Stopped</span> HTTP 403</td><td>Not needed</td></tr>
 <tr><td>6</td><td>Inline edit in the Jira work item view after approval</td><td><span class="lz ok">Stopped</span> Jira shows an error and keeps the value</td><td>Not needed</td></tr>
+<tr><td>7</td><td>A Jira Automation rule changes the vendor's bank account in Assets after approval</td><td><span class="lz bad">Not stopped</span></td><td><span class="lz ok">Caught</span> voided, new approval waits</td></tr>
 </tbody>
 </table></div>
 <p>Comments and entity properties can still be added after approval. They are not part of what the approver signs, so we do not count them.</p>
-<div class="note">Not measured: changes made by a Jira Automation rule. We make no claim about Automation either way.</div>
+<div class="note">Row 7 was measured once in the browser on 20 December 2026. A rule that edits the amount on the request itself is stopped by Jira's lock. Row numbers on this page differ from the matrix: row 7 here is row 9 there.</div>
 
 <h2>Try it yourself</h2>
 <ol>
@@ -45,13 +46,13 @@
 
 <h2>Other claims</h2>
 <ul>
-<li><strong>Nothing leaves your site.</strong> The app calls no outside servers and uses no AI model. Its permissions are shown on the Jira install screen. It needs write access to set up the demo project and the vendor records in Assets.</li>
+<li><strong>Nothing leaves your site.</strong> The app calls no outside servers and calls no AI model itself. Its optional Rovo agent runs inside Atlassian's own Rovo. Its permissions are shown on the Jira install screen. It needs write access to set up the demo project and the vendor records in Assets.</li>
 <li><strong>The approval is Jira's own.</strong> Approving in the packet records a real Jira Service Management approval, made as you, in the request's Approvals section.</li>
 </ul>
 
 <h2>Read the tests</h2>
 <ul>
-<li>The six measured changes, with the result of each: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/signed-as-seen/docs/LOCK_MATRIX.md"><code>docs/LOCK_MATRIX.md</code></a>.</li>
+<li>Every measured change, with the result of each: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/signed-as-seen/docs/LOCK_MATRIX.md"><code>docs/LOCK_MATRIX.md</code></a>.</li>
 <li>A stale approve click is refused, a bank change voids the approval, and a new approval comes back: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/signed-as-seen/test/loop.test.ts"><code>test/loop.test.ts</code></a>.</li>
 <li>"Mark paid" is refused while an approval no longer matches, and the person who made the change cannot approve the new request: <a href="https://github.com/darshanrajagoli/forge-apps/blob/main/apps/signed-as-seen/test/paid-gate.test.ts"><code>test/paid-gate.test.ts</code></a>.</li>
 </ul>
@@ -60,10 +61,10 @@
 <h2>Limits</h2>
 <ul>
 <li>One measured run per row, on one test site. Not repeated across sites or plans.</li>
-<li>Row 3 is provisional, as explained above.</li>
+<li>Row 3 is provisional, as explained above (row 4 in the matrix).</li>
 <li>The demo data is fictional: five vendors and five requests.</li>
 </ul>
 </main>
-<footer>Published by Darshan Rajagoli, independent developer. Last updated 18 December 2026.</footer>
+<footer>Published by Darshan Rajagoli, independent developer. Last updated 20 December 2026.</footer>
 </body>
 </html>
